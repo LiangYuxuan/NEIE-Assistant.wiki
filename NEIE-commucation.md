@@ -50,6 +50,14 @@ check if response is not empty and including "LoginListeningResponse"
 
 Please note: "ReturnMessage" is encoded in charset as GBK.
 
+##### Decoded
+    {
+      LoginListeningResult: 2,
+      UserID: 6721,
+      UserNumber: 398728BA-71AE-4905-936F-94690B5A1DD1,
+      ReturnMessage: 已激活！
+    }
+
 #### Response Handle
 ##### LoginListeningResult
 * 0 -> Need Activation
