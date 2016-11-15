@@ -1,5 +1,8 @@
 # encode and decode
 
+## public.h
+includes the define and value of BASE(\S*)[256]
+
 ## encode
 encode strings by a method used by NEIE
 ### usage
