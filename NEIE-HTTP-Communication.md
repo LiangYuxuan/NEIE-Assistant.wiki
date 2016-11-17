@@ -197,6 +197,136 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 #### Response Handle
 	stores GetServerTimeResult for later use
 
+## Step 4
+(send end of subsection package)
+
+
+### POST http://(VAR_IP_PORT)/WebService/ServiceV3.asmx
+#### Request
+##### Header
+    Content-Type: text/xml; charset=utf-8
+    SOAPAction: http://www.open.com.cn/SetListeningResponseInformation
+##### Content
+
+	<?xml version="1.0" encoding="utf-8"?>
+	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+		<soap:Header>
+			<CredentialSoapHeader xmlns="http://www.open.com.cn">
+				<Username>9D6877699312C7FF56188470BB58AD8B</Username>
+				<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+				<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
+			</CredentialSoapHeader>
+		</soap:Header>
+		<soap:Body>
+			<SetListeningResponseInformation xmlns="http://www.open.com.cn">
+				<UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
+				<UserNumber>FDF50736EF1D4C62860660169691066A  D105B5165ADB0C3E6AD99A34C11E5C4D  F80501062D914D5B833D48237FE2E01244C28327AD5EE6817D8815BE89F176E4</UserNumber>
+				<SectionID>77561CD3C55D54903DD4B31525871810</SectionID>
+				<SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
+				<Response/>
+				<Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
+				<IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
+				<IsCompleted>69CA112421D2A3A00642664099C2391A</IsCompleted>
+				<BeginTime>C83A28F741F36D4E2173400F06D1816C  13237E91BB40C1E7683D7DDBA5DE8B1B</BeginTime>
+			</SetListeningResponseInformation>
+		</soap:Body>
+	</soap:Envelope>
+
+#### Response Example
+	<?xml version="1.0" encoding="utf-8"?>
+	<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<soap:Body>
+		<SetListeningResponseInformationResponse xmlns="http://www.open.com.cn">
+			<SetListeningResponseInformationResult>69CA112421D2A3A00642664099C2391A</SetListeningResponseInformationResult>
+		</SetListeningResponseInformationResponse>
+	</soap:Body>
+	</soap:Envelope>
+
+##### Decoded
+	Send Part:
+	UserID: 9083
+	UserNumber: BE4BC63F-C5BF-4434-94AC-CA0CF6B4E4C2
+	SectionID: 3414
+	SubSectionID: 0
+	Score: 0
+	IsSaveResponse: 0
+	IsCompleted: 1
+	BeginTime: 2016-11-17 13:06:26
+
+	recv part:
+	SetListeningResponseInformationResult: 1
+
+#### Response Handle
+##### SetListeningResponseInformationResult
+* 1 -> Successfully completed
+* anyElse -> failed
+
+## Step 5
+(send start of section package)
+
+
+### POST http://(VAR_IP_PORT)/WebService/ServiceV3.asmx
+#### Request
+##### Header
+    Content-Type: text/xml; charset=utf-8
+    SOAPAction: http://www.open.com.cn/SetListeningResponseInformation
+##### Content
+
+	<?xml version="1.0" encoding="utf-8"?>
+	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+	<soap:Header>
+		<CredentialSoapHeader xmlns="http://www.open.com.cn">
+			<Username>9D6877699312C7FF56188470BB58AD8B</Username>
+			<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
+		</CredentialSoapHeader>
+	</soap:Header>
+	<soap:Body>
+		<SetListeningResponseInformation xmlns="http://www.open.com.cn">
+			<UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
+			<UserNumber>FDF50736EF1D4C62860660169691066A  D105B5165ADB0C3E6AD99A34C11E5C4D  F80501062D914D5B833D48237FE2E01244C28327AD5EE6817D8815BE89F176E4</UserNumber>
+			<SectionID>D802DF6AD825DF6AC5B04B9280365B48</SectionID>
+			<SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
+			<Response/>
+			<Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
+			<IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
+			<IsCompleted>3E0D799AA4A827B6FBD83D2AC1C828BF</IsCompleted>
+			<BeginTime>23448AC6838888974C106B94520103C273A211EA4DBD6458CC6640317CDE6103</BeginTime>
+		</SetListeningResponseInformation>
+	</soap:Body>
+	</soap:Envelope>
+
+#### Response Example
+	<?xml version="1.0" encoding="utf-8"?>
+	<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<soap:Body>
+		<SetListeningResponseInformationResponse xmlns="http://www.open.com.cn">
+	<SetListeningResponseInformationResult>69CA112421D2A3A00642664099C2391A</SetListeningResponseInformationResult>
+		</SetListeningResponseInformationResponse>
+	</soap:Body>
+	</soap:Envelope>
+
+##### Decoded
+	Send Part:
+	UserID: 9083
+	UserNumber: BE4BC63F-C5BF-4434-94AC-CA0CF6B4E4C2
+	SectionID: 3417
+	SubSectionID: 0
+	Score: 0
+	IsSaveResponse: 0
+	IsCompleted: 0
+	BeginTime: 2016-11-17 13:16:34
+
+	recv part:
+	SetListeningResponseInformationResult: 1
+
+#### Response Handle
+##### SetListeningResponseInformationResult
+* 1 -> Successfully completed
+* anyElse -> failed
+
+
+
 
 
 
