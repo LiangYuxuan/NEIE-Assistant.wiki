@@ -84,7 +84,7 @@ Login
       </soap:Body>
     </soap:Envelope>
 
-Please note: "ReturnMessage" is encoded in charset as GBK.
+*"ReturnMessage" is encoded in GBK charset.*
 ###### Decoded
     {
       LoginListeningResult: "2",
@@ -191,8 +191,7 @@ Store as VAR_SUB_SECTION_ID
 Store as VAR_UNIT_ID
 
 ## Step 3-2
-Report section status
-*only need to report when section finished*
+Report section status *(only need to report when section finished)*
 ### POST /WebService/ServiceV3.asmx
 #### Request
 ##### Header
