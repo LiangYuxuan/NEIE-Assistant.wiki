@@ -98,8 +98,10 @@ Login
 * 1 -> login failed
 * 2 -> login successfully
 * else -> fail
+
 ###### UserID
 Store decode(this) as VAR_USER_ID
+
 ###### UserNumber
 Store decode(this) as VAR_USER_NUMBER
 
@@ -183,10 +185,13 @@ Get current status
 ###### GetListeningProgressResult
 * 0 -> Unit not completed
 * 1 -> Unit completed
+
 ###### SectionID
 Store as VAR_SECTION_ID
+
 ###### SubSectionID
 Store as VAR_SUB_SECTION_ID
+
 ###### UnitID
 Store as VAR_UNIT_ID
 
@@ -434,6 +439,7 @@ Repost end of section
       SetListeningResponseInformationResult: 1
     }
 ##### Handle
+###### SetListeningResponseInformationResult
 * 1 -> success
 * else -> fail
 
