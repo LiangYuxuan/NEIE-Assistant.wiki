@@ -15,7 +15,7 @@ check if response is not empty and including "LoginListeningResponse"
     Content-Type: text/xml; charset=utf-8
     SOAPAction: http://www.open.com.cn/LoginListening
 ##### Content
-    <?xml version=""1.0"" encoding=""utf-8""?>
+    <?xml version="1.0" encoding="utf-8"?>
     <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
       <soap:Header>
         <CredentialSoapHeader xmlns="http://www.open.com.cn">
@@ -72,7 +72,7 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
     SOAPAction: http://www.open.com.cn/GetListeningProgress
 ##### Content
 
-	<?xml version="1.0" encoding="utf-8"?
+	<?xml version="1.0" encoding="utf-8"?>
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 	<soap:Header>
 		<CredentialSoapHeader xmlns="http://www.open.com.cn">
