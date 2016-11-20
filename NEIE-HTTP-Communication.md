@@ -187,13 +187,13 @@ Get current status
 * 1 -> Unit completed
 
 ###### SectionID
-Store as VAR_SECTION_ID
+Store this as VAR_SECTION_ID
 
 ###### SubSectionID
-Store as VAR_SUB_SECTION_ID
+Store this as VAR_SUB_SECTION_ID
 
 ###### UnitID
-Store as VAR_UNIT_ID
+Store this as VAR_UNIT_ID
 
 ## Step 3-2
 Report section status *(only need to report when section finished)*
@@ -340,7 +340,7 @@ Get server time
     }
 ##### Handle
 ###### GetServerTimeResult
-Store as VAR_BEGIN_TIME
+Store this as VAR_BEGIN_TIME
 
 ## Step 4
 Repost end of section
@@ -491,29 +491,29 @@ Report start of section
       VAR_ENCODED_BEGIN_TIME: encode(VAR_BEGIN_TIME)
     }
 ##### Example
-<?xml version="1.0" encoding="utf-8"?>
-<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
-  <soap:Header>
-    <CredentialSoapHeader xmlns="http://www.open.com.cn">
-      <Username>9D6877699312C7FF56188470BB58AD8B</Username>
-      <Password>9D6877699312C7FF56188470BB58AD8B</Password>
-      <ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
-    </CredentialSoapHeader>
-  </soap:Header>
-  <soap:Body>
-    <SetListeningResponseInformation xmlns="http://www.open.com.cn">
-      <UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
-      <UserNumber>23E87B1AA14A4DCBEBD8105E804502EE  C6B46A39DD4DE697289A4420DE045CBB  92D82E3BC0E19F2CE3F7EE452305EDDF</UserNumber>
-      <SectionID>09EED205E49272FCBCC8C76D8FDFA998</SectionID>
-      <SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
-      <Response></Response>
-      <Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
-      <IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
-      <IsCompleted>3E0D799AA4A827B6FBD83D2AC1C828BF</IsCompleted>
-      <BeginTime>292521C3B757787BCC86F43A2665BD99 754625A8E451373DBD42612960AC9A27</BeginTime>
-    </SetListeningResponseInformation>
-  </soap:Body>
-</soap:Envelope>
+    <?xml version="1.0" encoding="utf-8"?>
+    <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+      <soap:Header>
+        <CredentialSoapHeader xmlns="http://www.open.com.cn">
+          <Username>9D6877699312C7FF56188470BB58AD8B</Username>
+          <Password>9D6877699312C7FF56188470BB58AD8B</Password>
+          <ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
+        </CredentialSoapHeader>
+      </soap:Header>
+      <soap:Body>
+        <SetListeningResponseInformation xmlns="http://www.open.com.cn">
+          <UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
+          <UserNumber>23E87B1AA14A4DCBEBD8105E804502EE  C6B46A39DD4DE697289A4420DE045CBB  92D82E3BC0E19F2CE3F7EE452305EDDF</UserNumber>
+          <SectionID>09EED205E49272FCBCC8C76D8FDFA998</SectionID>
+          <SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
+          <Response></Response>
+          <Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
+          <IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
+          <IsCompleted>3E0D799AA4A827B6FBD83D2AC1C828BF</IsCompleted>
+          <BeginTime>292521C3B757787BCC86F43A2665BD99 754625A8E451373DBD42612960AC9A27</BeginTime>
+        </SetListeningResponseInformation>
+      </soap:Body>
+    </soap:Envelope>
 ###### Decoded
     {
       Username: "20162180044",
@@ -530,14 +530,14 @@ Report start of section
 
 #### Response
 ##### Example
-	<?xml version="1.0" encoding="utf-8"?>
-	<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  	<soap:Body>
-  		<SetListeningResponseInformationResponse xmlns="http://www.open.com.cn">
-      	<SetListeningResponseInformationResult>69CA112421D2A3A00642664099C2391A</SetListeningResponseInformationResult>
-  		</SetListeningResponseInformationResponse>
-  	</soap:Body>
-	</soap:Envelope>
+  	<?xml version="1.0" encoding="utf-8"?>
+  	<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    	<soap:Body>
+    		<SetListeningResponseInformationResponse xmlns="http://www.open.com.cn">
+        	<SetListeningResponseInformationResult>69CA112421D2A3A00642664099C2391A</SetListeningResponseInformationResult>
+    		</SetListeningResponseInformationResponse>
+    	</soap:Body>
+  	</soap:Envelope>
 ###### Decoded
     {
       SetListeningResponseInformationResult: 1
