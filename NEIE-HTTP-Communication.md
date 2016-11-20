@@ -76,8 +76,8 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 	<soap:Header>
 		<CredentialSoapHeader xmlns="http://www.open.com.cn">
-			<Username>9D6877699312C7FF56188470BB58AD8B</Username>
-			<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<Username>(VAR_ENCODED_USERNAME)</Username>
+			<Password>(VAR_ENCODED_PASSWORD)</Password>
 			<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
 		</CredentialSoapHeader>
 	</soap:Header>
@@ -123,21 +123,21 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
     SOAPAction: http://www.open.com.cn/SetListeningUnitLearnStaus
 ##### Content
 
-	<?xml version="1.0" encoding="utf-8"?
+	<?xml version="1.0" encoding="utf-8"?>
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 	<soap:Header>
 		<CredentialSoapHeader xmlns="http://www.open.com.cn">
-			<Username>9D6877699312C7FF56188470BB58AD8B</Username>
-			<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<Username>(VAR_ENCODED_USERNAME)</Username>
+			<Password>(VAR_ENCODED_PASSWORD)</Password>
 			<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
 		</CredentialSoapHeader>
 	</soap:Header>
 	<soap:Body>
 		<SetListeningUnitLearnStaus xmlns="http://www.open.com.cn">
-			<UserID>9083</UserID>
-			<LevelID>3</LevelID>
-			<UnitID>2</UnitID>
-			<Status>1</Status>
+			<UserID>(VAR_ENCODED_USER_ID)</UserID>
+			<LevelID>(VAR_ENCODED_LEVEL_ID)</LevelID>
+			<UnitID>(VAR_ENCODED_UNIT_ID)</UnitID>
+			<Status>(VAR_ENCODED_STATUS_ID)</Status>
 		</SetListeningUnitLearnStaus>
 	</soap:Body>
 	</soap:Envelope>
@@ -148,13 +148,23 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 * 1 -> Unit completed
 
 #### Response Example
-	*unknown,not used*
+	<?xml version="1.0" encoding="utf-8"?>
+	<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<soap:Body>
+		<SetListeningUnitLearnStausResponse xmlns="http://www.open.com.cn">
+			<SetListeningUnitLearnStausResult>69CA112421D2A3A00642664099C2391A</SetListeningUnitLearnStausResult>
+		</SetListeningUnitLearnStausResponse>
+	</soap:Body>
+	</soap:Envelope>
 
 ##### Decoded
-	*unknown,not used*
+	<Status: 1
+	SetListeningUnitLearnStausResult: 1
 
 #### Response Handle
-	*unknown,not used*
+##### SetListeningUnitLearnStausResult
+* 1 -> Successfully completed
+* anyElse -> failed
 
 ## Step 3-3
 (fetch server time to start)
@@ -171,8 +181,8 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 	<soap:Header>
 		<CredentialSoapHeader xmlns="http://www.open.com.cn">
-			<Username>9D6877699312C7FF56188470BB58AD8B</Username>
-			<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<Username>(VAR_ENCODED_USERNAME)</Username>
+			<Password>(VAR_ENCODED_PASSWORD)</Password>
 			<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
 		</CredentialSoapHeader>
 	</soap:Header>
@@ -212,22 +222,22 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 		<soap:Header>
 			<CredentialSoapHeader xmlns="http://www.open.com.cn">
-				<Username>9D6877699312C7FF56188470BB58AD8B</Username>
-				<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<Username>(VAR_ENCODED_USERNAME)</Username>
+			<Password>(VAR_ENCODED_PASSWORD)</Password>
 				<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
 			</CredentialSoapHeader>
 		</soap:Header>
 		<soap:Body>
 			<SetListeningResponseInformation xmlns="http://www.open.com.cn">
-				<UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
-				<UserNumber>FDF50736EF1D4C62860660169691066A  D105B5165ADB0C3E6AD99A34C11E5C4D  F80501062D914D5B833D48237FE2E01244C28327AD5EE6817D8815BE89F176E4</UserNumber>
-				<SectionID>77561CD3C55D54903DD4B31525871810</SectionID>
-				<SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
+				<UserID>(VAR_ENCODED_USER_ID)</UserID>
+				<UserNumber>(VAR_ENCODED_USER_NUMBER)</UserNumber>
+				<SectionID>(VAR_ENCODED_SECTION_ID)</SectionID>
+				<SubSectionID>(VAR_ENCODED_SUB_SECTION_ID)</SubSectionID>
 				<Response/>
-				<Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
-				<IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
-				<IsCompleted>69CA112421D2A3A00642664099C2391A</IsCompleted>
-				<BeginTime>C83A28F741F36D4E2173400F06D1816C  13237E91BB40C1E7683D7DDBA5DE8B1B</BeginTime>
+				<Score>(VAR_ENCODED_SCORE)</Score>
+				<IsSaveResponse>(CONST_ENCODED_0)</IsSaveResponse>
+				<IsCompleted>(CONST_ENCODED_1)</IsCompleted>
+				<BeginTime>(VAR_ENCODED_BEGIN_TIME)</BeginTime>
 			</SetListeningResponseInformation>
 		</soap:Body>
 	</soap:Envelope>
@@ -244,7 +254,7 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 
 ##### Decoded
 	Send Part:
-	UserID: 9083
+	UserID: ****
 	UserNumber: BE4BC63F-C5BF-4434-94AC-CA0CF6B4E4C2
 	SectionID: 3414
 	SubSectionID: 0
@@ -276,22 +286,22 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 	<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
 	<soap:Header>
 		<CredentialSoapHeader xmlns="http://www.open.com.cn">
-			<Username>9D6877699312C7FF56188470BB58AD8B</Username>
-			<Password>9D6877699312C7FF56188470BB58AD8B</Password>
+			<Username>(VAR_ENCODED_USERNAME)</Username>
+			<Password>(VAR_ENCODED_PASSWORD)</Password>
 			<ClientCredential>83BCC79913F2331685F4851C4ED2DA72  E37438347941F22F6A873D18CE562AC9</ClientCredential>
 		</CredentialSoapHeader>
 	</soap:Header>
 	<soap:Body>
 		<SetListeningResponseInformation xmlns="http://www.open.com.cn">
-			<UserID>5DA60AF6FB37E94AA5BB333B9E853803</UserID>
-			<UserNumber>FDF50736EF1D4C62860660169691066A  D105B5165ADB0C3E6AD99A34C11E5C4D  F80501062D914D5B833D48237FE2E01244C28327AD5EE6817D8815BE89F176E4</UserNumber>
-			<SectionID>D802DF6AD825DF6AC5B04B9280365B48</SectionID>
-			<SubSectionID>3E0D799AA4A827B6FBD83D2AC1C828BF</SubSectionID>
-			<Response/>
-			<Score>3E0D799AA4A827B6FBD83D2AC1C828BF</Score>
-			<IsSaveResponse>3E0D799AA4A827B6FBD83D2AC1C828BF</IsSaveResponse>
-			<IsCompleted>3E0D799AA4A827B6FBD83D2AC1C828BF</IsCompleted>
-			<BeginTime>23448AC6838888974C106B94520103C273A211EA4DBD6458CC6640317CDE6103</BeginTime>
+				<UserID>(VAR_ENCODED_USER_ID)</UserID>
+				<UserNumber>(VAR_ENCODED_USER_NUMBER)</UserNumber>
+				<SectionID>(VAR_ENCODED_SECTION_ID)</SectionID>
+				<SubSectionID>(VAR_ENCODED_SUB_SECTION_ID)</SubSectionID>
+				<Response/>
+				<Score>(VAR_ENCODED_SCORE)</Score>
+				<IsSaveResponse>(CONST_ENCODED_0)</IsSaveResponse>
+				<IsCompleted>(CONST_ENCODED_0)</IsCompleted>
+				<BeginTime>(VAR_ENCODED_BEGIN_TIME)</BeginTime>
 		</SetListeningResponseInformation>
 	</soap:Body>
 	</soap:Envelope>
@@ -308,7 +318,7 @@ Please note: "ReturnMessage" is encoded in charset as GBK.
 
 ##### Decoded
 	Send Part:
-	UserID: 9083
+	UserID: ****
 	UserNumber: BE4BC63F-C5BF-4434-94AC-CA0CF6B4E4C2
 	SectionID: 3417
 	SubSectionID: 0
